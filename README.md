@@ -71,38 +71,42 @@ Values are type placeholders from the API's published schema, not real data.
 ```json
 {
   "dataset_type": "documentation_and_code",
-  "url": "https://example.com/...",
-  "date": "2026-01-01T12:00:00Z",
-  "has_readme": false,
-  "files_count": 0,
+  "url": "https://github.com/psf/requests",
+  "date": "2011-02-13T18:38:17.000Z",
+  "has_readme": true,
+  "files_count": 20,
   "files": [
-    "string"
+    ".github",
+    "docs",
+    "ext",
+    "tests",
+    ".coveragerc"
   ],
-  "total_sections": 0,
+  "total_sections": 4,
   "records": [
     {
-      "instruction": "string",
-      "context": "string",
+      "instruction": "Explain Requests",
+      "context": "Requests is a simple, yet elegant, HTTP library.\nRequests allows you to send HTTP/1.1 requests extremely easily. There’s no need to manually add query strings to your URLs, or to form-encode your PUT & POST data — but nowadays, just use the json method!\nRequests is one of the most downloaded Python packages today, pulling in around 300M downloads / week — according to GitHub, Requests is…",
       "code_examples": [
-        "string"
+        ">>> import requests\n>>> r = requests.get('https://httpbin.org/basic-auth/user/pass', auth=('user', 'pass'))\n>>> r.status_code\n200\n>>> r.headers['content-type']\n'application/json; charset=utf8'\n>>> r.encoding\n'utf-8'\n>>> r.text\n'{\"authenticated\": true, ...'\n>>> r.json()\n{'authenticated': True, ...}"
       ]
-    }
-  ],
-  "title": "string",
-  "author": "string",
-  "status": "string",
-  "instruction": "string",
-  "input": "string",
-  "output": "string",
-  "all_comments": [
+    },
     {
-      "text": "string",
-      "code_blocks": [
-        "string"
+      "instruction": "Explain Installing Requests and Supported Versions",
+      "context": "Requests is available on PyPI:\nRequests officially supports Python 3.10+.",
+      "code_examples": [
+        "$ python -m pip install requests"
+      ]
+    },
+    {
+      "instruction": "Explain Cloning the repository",
+      "context": "When cloning the Requests repository, you may need to add the -c fetch.fsck.badTimezone=ignore flag to avoid an error about a bad commit timestamp (see this issue for more background):\nYou can also apply this setting to your global Git config:",
+      "code_examples": [
+        "git clone -c fetch.fsck.badTimezone=ignore https://github.com/psf/requests.git",
+        "git config --global fetch.fsck.badTimezone ignore"
       ]
     }
   ],
-  "note": "string",
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
     "execution_time_ms": 842,
@@ -146,23 +150,27 @@ Values are type placeholders from the API's published schema, not real data.
 
 ```json
 {
-  "repository_url": "https://example.com/...",
-  "owner": "string",
-  "name": "string",
-  "full_name": "string",
-  "description": "string",
-  "website": "string",
-  "stars": 0,
-  "forks": 0,
-  "watchers": 0,
-  "open_issues": "string",
-  "open_pull_requests": "string",
+  "repository_url": "https://github.com/tiangolo/fastapi",
+  "owner": "fastapi",
+  "name": "fastapi",
+  "full_name": "fastapi/fastapi",
+  "description": "FastAPI framework, high performance, easy to learn, fast to code, ready for production",
+  "website": "https://fastapi.tiangolo.com/",
+  "stars": 105408,
+  "forks": 10390,
+  "watchers": 799,
+  "open_issues": "1",
+  "open_pull_requests": "43",
   "topics": [
-    "string"
+    "api",
+    "async",
+    "fastapi",
+    "framework",
+    "json"
   ],
-  "created_date": "2026-01-01T12:00:00Z",
-  "license": "string",
-  "default_branch": "string",
+  "created_date": "2018-12-08T08:21:47.000Z",
+  "license": "MIT License",
+  "default_branch": "master",
   "is_fork": false,
   "is_archived": false,
   "_metadata": {
@@ -210,27 +218,46 @@ Values are type placeholders from the API's published schema, not real data.
 
 ```json
 {
-  "profile_url": "https://example.com/...",
-  "username": "string",
-  "full_name": "string",
-  "bio": "string",
-  "company": "string",
-  "location": "string",
-  "website": "string",
-  "public_email": "user@example.com",
+  "profile_url": "https://github.com/sindresorhus",
+  "username": "sindresorhus",
+  "full_name": "Sindre Sorhus",
+  "bio": "Full-Time Open-Sourcerer. Focused on Swift & JavaScript. Makes macOS apps, CLI tools, npm packages.",
+  "company": "",
+  "location": "",
+  "website": "https://sindresorhus.com/apps",
+  "public_email": "",
   "social_links": [
-    "string"
+    "https://twitter.com/sindresorhus",
+    "https://mastodon.social/@sindresorhus",
+    "https://bsky.app/profile/sindresorhus.com",
+    "https://instagram.com/sindresorhus"
   ],
-  "followers": "string",
-  "following": "string",
+  "followers": "84.8k",
+  "following": "16",
   "pinned_repositories": [
     {
-      "name": "string",
-      "url": "https://example.com/...",
-      "description": "string",
-      "language": "string",
-      "stars": "string",
-      "forks": "string"
+      "name": "type-fest",
+      "url": "https://github.com/sindresorhus/type-fest",
+      "description": "A collection of essential TypeScript types",
+      "language": "TypeScript",
+      "stars": "17.6k",
+      "forks": "744"
+    },
+    {
+      "name": "ky",
+      "url": "https://github.com/sindresorhus/ky",
+      "description": "🌳 Tiny & elegant JavaScript HTTP client based on the Fetch API",
+      "language": "TypeScript",
+      "stars": "17.3k",
+      "forks": "1.1k"
+    },
+    {
+      "name": "KeyboardShortcuts",
+      "url": "https://github.com/sindresorhus/KeyboardShortcuts",
+      "description": "⌨️ Add user-customizable global keyboard shortcuts (hotkeys) to your macOS app in minutes",
+      "language": "Swift",
+      "stars": "2.7k",
+      "forks": "253"
     }
   ],
   "_metadata": {
