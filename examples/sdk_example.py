@@ -1,9 +1,9 @@
 """GitHub scraper API: DataGuru Python SDK example.
 
 Runs DataGuru's GitHub APIs and prints the JSON they return:
-  - GitHub AI Dataset & Documentation Collection: $0.0022 per successful request ($2.20 per 1,000)
-  - GitHub Repository Details & Metrics: $0.0022 per successful request ($2.20 per 1,000)
-  - GitHub Developer Talent Sourcing & Profiles: $0.0022 per successful request ($2.20 per 1,000)
+  - GitHub AI Dataset & Documentation Collection: $0.0006 per successful request ($0.60 per 1,000)
+  - GitHub Repository Details & Metrics: $0.0006 per successful request ($0.60 per 1,000)
+  - GitHub Developer Talent Sourcing & Profiles: $0.0006 per successful request ($0.60 per 1,000)
 
 Setup:
     pip install -r requirements.txt

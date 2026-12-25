@@ -2,15 +2,15 @@
 
 Scrape GitHub with a JSON API. This repo has working Python examples for DataGuru's GitHub scraper APIs: GitHub AI Dataset & Documentation Collection, GitHub Repository Details & Metrics and GitHub Developer Talent Sourcing & Profiles.
 
-[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.0022 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
+[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.0006 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
 
 ## GitHub APIs
 
 | API | What it returns | Price | Page |
 | --- | --- | --- | --- |
-| [GitHub AI Dataset & Documentation Collection](#github-ai-dataset-documentation-collection) | Extract structured documentation sections, code snippets, file trees, and issue QA instruction-tuning pairs from GitHub repositories and issues for training AI models. | $0.0022 | [https://dataguru.cc/apis/github-dataset-collection/](https://dataguru.cc/apis/github-dataset-collection/) |
-| [GitHub Repository Details & Metrics](#github-repository-details-metrics) | Scrape comprehensive GitHub repository details including stars, forks, watchers, open issues, PR counts, topics, license, default branch, creation date, and description. | $0.0022 | [https://dataguru.cc/apis/github-repo-details/](https://dataguru.cc/apis/github-repo-details/) |
-| [GitHub Developer Talent Sourcing & Profiles](#github-developer-talent-sourcing-profiles) | Scrape GitHub developer profile information for technical recruiting and talent sourcing, including contact links, company, location, followers, and pinned repositories with stars. | $0.0022 | [https://dataguru.cc/apis/github-talent-sourcing/](https://dataguru.cc/apis/github-talent-sourcing/) |
+| [GitHub AI Dataset & Documentation Collection](#github-ai-dataset-documentation-collection) | Extract structured documentation sections, code snippets, file trees, and issue QA instruction-tuning pairs from GitHub repositories and issues for training AI models. | $0.0006 | [https://dataguru.cc/apis/github-dataset-collection/](https://dataguru.cc/apis/github-dataset-collection/) |
+| [GitHub Repository Details & Metrics](#github-repository-details-metrics) | Scrape comprehensive GitHub repository details including stars, forks, watchers, open issues, PR counts, topics, license, default branch, creation date, and description. | $0.0006 | [https://dataguru.cc/apis/github-repo-details/](https://dataguru.cc/apis/github-repo-details/) |
+| [GitHub Developer Talent Sourcing & Profiles](#github-developer-talent-sourcing-profiles) | Scrape GitHub developer profile information for technical recruiting and talent sourcing, including contact links, company, location, followers, and pinned repositories with stars. | $0.0006 | [https://dataguru.cc/apis/github-talent-sourcing/](https://dataguru.cc/apis/github-talent-sourcing/) |
 
 ## Quick start
 
@@ -45,7 +45,7 @@ All requests use the header `Authorization: Api-Key YOUR_API_KEY`. Errors return
 Extract structured documentation sections, code snippets, file trees, and issue QA instruction-tuning pairs from GitHub repositories and issues for training AI models.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/github/dataset-collection`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0006 per successful request ($0.60 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/github-dataset-collection/
 - Documentation: https://dataguru.cc/documentation/github-dataset-collection/
@@ -125,7 +125,7 @@ Values are type placeholders from the API's published schema, not real data.
 Scrape comprehensive GitHub repository details including stars, forks, watchers, open issues, PR counts, topics, license, default branch, creation date, and description.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/github/repo-details`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0006 per successful request ($0.60 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/github-repo-details/
 - Documentation: https://dataguru.cc/documentation/github-repo-details/
@@ -191,7 +191,7 @@ Values are type placeholders from the API's published schema, not real data.
 Scrape GitHub developer profile information for technical recruiting and talent sourcing, including contact links, company, location, followers, and pinned repositories with stars.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/github/talent-sourcing`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0006 per successful request ($0.60 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/github-talent-sourcing/
 - Documentation: https://dataguru.cc/documentation/github-talent-sourcing/
