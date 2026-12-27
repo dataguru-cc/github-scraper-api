@@ -46,7 +46,7 @@ Extract structured documentation sections, code snippets, file trees, and issue 
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/github/dataset-collection`
 - Price: $0.0006 per successful request ($0.60 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/github-dataset-collection/
 - Documentation: https://dataguru.cc/documentation/github-dataset-collection/
 
@@ -126,7 +126,7 @@ Scrape comprehensive GitHub repository details including stars, forks, watchers,
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/github/repo-details`
 - Price: $0.0006 per successful request ($0.60 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/github-repo-details/
 - Documentation: https://dataguru.cc/documentation/github-repo-details/
 
@@ -192,7 +192,7 @@ Scrape GitHub developer profile information for technical recruiting and talent 
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/github/talent-sourcing`
 - Price: $0.0006 per successful request ($0.60 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/github-talent-sourcing/
 - Documentation: https://dataguru.cc/documentation/github-talent-sourcing/
 
